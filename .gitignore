@@ -1,0 +1,139 @@
+# =====================================================
+# 🌍 Combined GitIgnore for Java + Angular + Node.js
+# =====================================================
+
+############################
+# 🧩 Node.js / Express
+############################
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+# Uncomment below if you use yarn
+# yarn.lock
+
+# Logs
+logs/
+*.log
+
+# Environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage (Istanbul, Jest, etc.)
+coverage/
+.nyc_output/
+
+# Uploaded files
+uploads/
+public/uploads/
+
+# Temporary build outputs
+dist/
+tmp/
+temp/
+
+############################
+# ☕ Java / Spring Boot
+############################
+# Maven / Gradle build output
+target/
+build/
+out/
+
+# IDE files
+*.iml
+.idea/
+.classpath
+.project
+.settings/
+.gradle/
+.gradle-cache/
+bin/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+
+# Compiled class files
+*.class
+
+# Generated JARs/WARs
+*.jar
+*.war
+
+# Spring Boot specific
+spring.log
+hs_err_pid*
+
+# Application properties (sensitive configs)
+application-*.yml
+application-*.yaml
+application-*.properties
+
+############################
+# 💻 Angular / Frontend
+############################
+# Angular build output
+/dist/
+/out-tsc/
+
+# Angular cache
+.angular/cache/
+.angular/
+
+# Dependencies
+node_modules/
+
+# Environment files
+src/environments/environment*.ts
+
+# Testing and coverage
+coverage/
+test-output/
+
+# IDE
+.idea/
+.vscode/
+*.sublime-workspace
+*.sublime-project
+
+############################
+# ⚙️ OS / Editor Files
+############################
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux / general temp
+*~
+# VSCode
+.vscode/
+.history/
+
+# Backup files
+*.bak
+*.old
+
+# =====================================================
+# ✅ End of File
+# =====================================================

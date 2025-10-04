@@ -1,0 +1,58 @@
+swagger: '2.0'
+info:
+  title: CRUD API
+  version: 1.0.0
+paths:
+  /items:
+    get:
+      summary: Get all items.
+      responses:
+        '200':
+          description: Successful operation
+    post:
+      summary: Create an item using POST parameters.
+      parameters:
+        - name: body
+          in: body
+          description: Item object
+          required: true
+          schema:
+            type: object
+            properties:
+              name:
+                type: string
+      responses:
+        '200':
+          description: Successful operation
+  /items/{id}:
+    put:
+      summary: Update an item by ID and name.
+      parameters:
+        - name: id
+          in: path
+          description: ID of the item
+          required: true
+          type: integer
+        - name: name
+          in: query
+          description: Updated name of the item
+          required: true
+          type: string
+      responses:
+        '200':
+          description: Successful operation
+        '404':
+          description: Item not found
+    delete:
+      summary: Delete an item by ID.
+      parameters:
+        - name: id
+          in: path
+          description: ID of the item
+          required: true
+          type: integer
+      responses:
+        '200':
+          description: Successful operation
+        '404':
+          description: Item not found
